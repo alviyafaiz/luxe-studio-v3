@@ -1,1 +1,360 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap');
+
+
+
+
+
+// body {
+//   font-family: 'Poppins', sans-serif;
+//   color: #333;
+// }
+
+// .bg-light-rose { background-color: #fff5f4; }
+
+// .service-card {
+//   background: #fff;
+//   border: 1px solid #eee;
+//   transition: all 0.3s ease;
+//   &:hover {
+//     border-color: #e29587;
+//     transform: translateY(-10px);
+//   }
+// }
+
+// .price-tag {
+//   display: block;
+//   font-weight: bold;
+//   color: #e29587;
+//   margin-top: 15px;
+//   font-size: 1.2rem;
+// }
+// body {
+//   font-family: 'Poppins', sans-serif;
+//   background-color: #ffffff;
+//   color: #1a1a1a; /* Hardcoded Dark Grey */
+//   margin: 0;
+//   padding: 0;
+//   overflow-x: hidden; /* Prevents awkward horizontal scrolling */
+// }
+
+// h1, h2, h3, .luxury-font {
+//   font-family: 'Playfair Display', serif;
+// }
+
+// /* Fixes the "squashed" look - Adds breathing room to every section */
+// section {
+//   padding: 80px 0;
+//   display: block;
+//   position: relative;
+// }
+
+// /* Container fix - ensures content doesn't hit the screen edges */
+// .container {
+//   width: 100%;
+//   padding-right: 15px;
+//   padding-left: 15px;
+//   margin-right: auto;
+//   margin-left: auto;
+// }
+
+// /* Make images look professional, not stretched */
+// img {
+//   max-width: 100%;
+//   height: auto;
+//   object-fit: cover;
+//   display: block;
+// }
+
+// /* Aesthetic Scrollbar */
+// ::-webkit-scrollbar {
+//   width: 8px;
+// }
+
+// ::-webkit-scrollbar-thumb {
+//   background: #d4af37; /* Hardcoded Gold */
+//   border-radius: 10px;
+// }
+
+// /* Quick Utility Classes for your HTML */
+// .bg-blush {
+//   background-color: #fff5f4; /* Hardcoded Blush */
+// }
+
+// .text-gold {
+//   color: #d4af37; /* Hardcoded Gold */
+// }
+
+
+/* Smooth Scroll for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Luxury Button Effect */
+.btn-luxury-lg {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-luxury-lg::after {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: 0.5s;
+  z-index: -1;
+}
+
+.btn-luxury-lg:hover::after {
+  left: 100%;
+}
+
+/* Section Transitions */
+[data-aos] {
+  pointer-events: none;
+}
+.aos-animate {
+  pointer-events: auto;
+}
+
+router-outlet + * {
+  display: block;
+  animation: fadeInPage 0.6s ease-in-out;
+}
+
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+.luxury-footer {
+  background-color: #121212; /* Richer than standard black */
+  color: #ffffff;
+  padding: 80px 0 30px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.text-gold {
+  color: #d4af37;
+}
+
+.footer-heading {
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+.footer-text {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.footer-link {
+  color: #a0a0a0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #d4af37;
+  padding-left: 8px; /* Subtle movement effect */
+}
+
+/* Social Icons */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: #1f1f1f;
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #d4af37;
+  color: #121212;
+  transform: translateY(-5px);
+}
+
+/* Newsletter Input */
+.footer-input {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 0;
+  font-size: 0.8rem;
+}
+
+.footer-input:focus {
+  background: #252525;
+  border-color: #d4af37;
+  box-shadow: none;
+  color: #fff;
+}
+
+.btn-gold-sm {
+  background: #d4af37;
+  color: #121212;
+  border: none;
+  padding: 0 20px;
+  transition: 0.3s;
+}
+
+.btn-gold-sm:hover {
+  background: #b8926a;
+}
+
+.footer-bottom {
+  border-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+
+
+// new font size 
+/* --- BASE RESET --- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfdfd;
+  color: #1a1a1a;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .luxury-font {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+section {
+  padding: 120px 0; /* Massive breathing room */
+  display: block;
+  position: relative;
+}
+
+/* --- CUSTOM SCROLLBAR (Midnight Cobalt) --- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #002C54; /* Midnight Cobalt */
+}
+
+/* --- UTILITIES --- */
+.text-accent { color: #002C54 !important; }
+.bg-accent { background-color: #002C54 !important; }
+
+.tracking-widest {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.italic-serif {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* --- BUTTONS --- */
+.btn-luxe-primary {
+  background: #121212;
+  color: #ffffff;
+  border: none;
+  padding: 20px 40px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  transition: 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  cursor: pointer;
+}
+
+.btn-luxe-primary:hover {
+  background: #002C54; /* Midnight Cobalt Pop */
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 44, 84, 0.15);
+}
+
+/* --- FOOTER --- */
+.luxury-footer {
+  background-color: #121212;
+  color: #ffffff;
+  padding: 100px 0 40px 0;
+}
+
+.footer-heading {
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  font-weight: 800;
+  color: #002C54; /* Midnight Cobalt */
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.footer-link {
+  color: #888888;
+  text-decoration: none;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  padding-left: 10px;
+  border-left: 1px solid #002C54;
+}
+
+/* --- FORMS --- */
+.group input:focus ~ label, 
+.group input:valid ~ label {
+  color: #002C54 !important; /* Pop color for active labels */
+}
+
+.luxe-submit-btn:hover .btn-line {
+  background: #002C54 !important;
+}
+
+/* --- SOCIALS --- */
+.social-icon {
+  width: 45px;
+  height: 45px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.4s;
+}
+
+.social-icon:hover {
+  background: #002C54;
+  border-color: #002C54;
+  transform: translateY(-5px);
+}

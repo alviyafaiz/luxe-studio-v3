@@ -1,0 +1,258 @@
+// .service-card { transition: 0.3s ease-in-out; border-radius: 15px; position: relative; overflow: hidden; }
+//     .service-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important; }
+//     .text-gold { color: #d4af37; }
+//     .price-badge { font-weight: bold; font-size: 1.2rem; color: #1a1a1a; border-top: 1px solid #f8f9fa; }
+//     .service-icon-wrap { width: 80px; height: 80px; background: #fff5f4; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; }
+
+
+.services-modern {
+  background-color: #ffffff;
+  padding: 100px 0;
+}
+
+.italic-serif {
+  font-style: italic;
+  font-family: 'Playfair Display', serif;
+}
+
+.tracking-widest {
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+}
+
+/* The New Card Structure */
+.service-card-new {
+  position: relative;
+  height: 450px;
+  padding: 50px;
+  border: 1px solid #f0f0f0; /* Subtle thin lines like a magazine */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+  background: #fff;
+  cursor: pointer;
+}
+
+.card-number {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  font-size: 5rem;
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  color: #f8f8f8; /* Very light watermark */
+  transition: 0.5s;
+  z-index: 1;
+}
+
+.card-content {
+  position: relative;
+  z-index: 3;
+  transition: 0.5s;
+}
+
+.service-desc {
+  color: #666;
+  font-size: 0.9rem;
+  max-width: 80%;
+  margin-bottom: 30px;
+  opacity: 1;
+  transition: 0.5s;
+}
+
+.card-footer-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modern-price {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.arrow-link {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+/* Hover Effects: The Magic */
+.service-bg-image {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(100%);
+  opacity: 0;
+  transition: 0.8s transform, 0.5s opacity;
+  transform: scale(1.1);
+  z-index: 2;
+}
+
+.service-card-new:hover {
+  border-color: transparent;
+}
+
+.service-card-new:hover .service-bg-image {
+  opacity: 0.15; /* Subtle image reveal */
+  transform: scale(1);
+  filter: grayscale(0%);
+}
+
+.service-card-new:hover .card-content {
+  transform: translateY(-10px);
+}
+
+.service-card-new:hover .card-number {
+  color: #d4af37;
+  opacity: 0.2;
+}
+
+.service-card-new:hover .arrow-link {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+
+
+
+
+
+.services-mosaic {
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+/* Sticky Left Column */
+.sticky-column {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: #121212; /* Dark Luxury contrast */
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+  z-index: 10;
+}
+
+.sticky-content .italic-serif {
+  font-style: italic;
+}
+
+.scroll-indicator .line {
+  width: 1px;
+  height: 100px;
+  background: linear-gradient(#d4af37, transparent);
+  margin-top: 20px;
+}
+
+/* Service Row Styling */
+.service-row {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.5s ease;
+}
+
+.service-row:hover {
+  background-color: #fffaf9; /* Subtle blush hover */
+}
+
+.row-number {
+  font-family: 'Playfair Display', serif;
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.service-visual-wrap {
+  height: 500px;
+  width: 100%;
+}
+
+.service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: 0.8s all cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.service-row:hover .service-img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+.img-overlay-gold {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(212, 175, 55, 0.1);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.service-row:hover .img-overlay-gold {
+  opacity: 1;
+}
+
+.btn-book-link {
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: #121212;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 5px;
+  transition: 0.3s;
+}
+
+.btn-book-link:hover {
+  color: #d4af37;
+  letter-spacing: 3px;
+}
+
+/* Mobile Responsive adjustment */
+@media (max-width: 992px) {
+  .service-visual-wrap { height: 300px; }
+  .service-row { border-bottom: 5px solid #121212; }
+}
+
+
+
+
+/* Ensure the parent row allows for sticking */
+.services-mosaic .row.g-0 {
+  display: flex;
+  align-items: stretch; /* This is the key: makes columns same height */
+  position: relative;
+}
+
+.sticky-column {
+  position: sticky;
+  top: 0;
+  height: 100vh; /* Keeps it exactly the height of the screen */
+  background-color: #121212;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden; /* Prevents internal scrolling */
+}
+
+/* Add a fallback for the left space if the sticky fails */
+.services-mosaic {
+  background-color: #121212; /* Matches the sticky sidebar color */
+}
+
+.services-list {
+  background-color: #ffffff; /* Keeps the right side clean white */
+  min-height: 100vh;
+}

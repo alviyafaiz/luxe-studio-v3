@@ -1,0 +1,143 @@
+.bg-soft-light { background-color: #f9f9f9; }
+.py-120 { padding: 120px 0; }
+
+.concierge-wrapper {
+  background: #fff;
+  box-shadow: 0 50px 100px rgba(0,0,0,0.03); /* Extremely soft shadow */
+}
+
+/* Info Side Styling */
+.concierge-info {
+  background: #121212;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.gold-dot {
+  width: 8px;
+  height: 8px;
+  background: #d4af37;
+  border-radius: 50%;
+}
+
+.detail-item {
+  margin-bottom: 30px;
+}
+
+.detail-item label {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 3px;
+  color: #888;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.detail-item p {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Floating Label Form Logic */
+.group {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.group input, .group textarea {
+  font-size: 0.95rem;
+  padding: 10px 10px 10px 5px;
+  display: block;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.group input:focus, .group textarea:focus {
+  outline: none;
+  border-bottom-color: #121212;
+}
+
+.group label {
+  color: #999;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  position: absolute;
+  pointer-events: none;
+  left: 5px;
+  top: 10px;
+  transition: 0.3s ease all;
+}
+
+/* Label Animation */
+.group input:focus ~ label, .group input:valid ~ label,
+.group textarea:focus ~ label, .group textarea:valid ~ label {
+  top: -20px;
+  font-size: 0.6rem;
+  color: #d4af37;
+}
+
+/* Minimal Select */
+.form-sub-label {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.minimal-select {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 10px 0;
+  background: transparent;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* The Submit Button */
+.luxe-submit-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn-text {
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  transition: 0.4s;
+}
+
+.btn-line {
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: #d4af37;
+  margin-top: 10px;
+  transition: 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.luxe-submit-btn:hover .btn-line {
+  width: 100%;
+}
+
+.luxe-submit-btn:hover .btn-text {
+  color: #d4af37;
+}
+
+/* Responsive Padding */
+@media (min-width: 992px) {
+  .p-lg-100 { padding: 100px !important; }
+}

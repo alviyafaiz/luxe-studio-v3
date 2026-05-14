@@ -1,0 +1,162 @@
+<!-- <section id="contact" class="py-5 bg-white">
+      <div class="container py-5 border rounded shadow-lg bg-white overflow-hidden">
+        <div class="row g-0">
+          <div class="col-lg-5 bg-dark text-white p-5">
+            <h2 class="luxury-font mb-4">Book Your Glam</h2>
+            <p class="mb-5 opacity-75">Let’s discuss your vision. Our team will get back to you within 24 hours.</p>
+            <div class="d-flex mb-4 gap-3 align-items-center">
+              <i class="bi bi-geo-alt fs-3 text-gold"></i>
+              <span>45 Fashion Square, South Extension, Delhi</span>
+            </div>
+            <div class="d-flex mb-4 gap-3 align-items-center">
+              <i class="bi bi-telephone fs-3 text-gold"></i>
+              <span>+91 98765 43210</span>
+            </div>
+            <div class="d-flex gap-3 align-items-center">
+              <i class="bi bi-envelope fs-3 text-gold"></i>
+              <span>hello&#64;luxestudio.com</span>
+            </div>
+          </div>
+          <div class="col-lg-7 p-5">
+          <form [formGroup]="contactForm" (ngSubmit)="onSumbit(contactForm)">
+  <div class="row g-3">
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">NAME</label>
+      <input
+        type="text"
+        formControlName="name"
+        class="form-control rounded-0 p-3"
+        placeholder="Enter name"
+      >
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">EMAIL</label>
+      <input
+        type="email"
+        formControlName="email"
+        class="form-control rounded-0 p-3"
+        placeholder="Enter email"
+      >
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">SELECT SERVICE</label>
+      <select
+        formControlName="service"
+        class="form-select rounded-0 p-3"
+      >
+        <option value="bridal">Bridal Makeup</option>
+        <option value="party">Party/Event Glam</option>
+        <option value="tutorial">Private Lesson</option>
+      </select>
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">YOUR VISION</label>
+      <textarea
+        formControlName="message"
+        class="form-control rounded-0 p-3"
+        rows="4"
+        placeholder="Tell us about your event..."
+      ></textarea>
+    </div>
+
+    <div class="col-12 mt-4">
+      <button
+        type="submit"
+        [disabled]="contactForm.invalid || isSubmitting"
+        class="btn btn-dark w-100 py-3 rounded-0 tracking-widest fw-bold"
+      >
+        {{ isSubmitting ? 'SENDING REQUEST...' : 'REQUEST APPOINTMENT' }}
+      </button>
+    </div>
+
+  </div>
+</form>
+        </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section id="contact" class="inquiry-section py-120 bg-soft-light">
+  <div class="container">
+    <div class="row g-0 concierge-wrapper">
+      
+      <!-- Left Side: Information Architecture -->
+      <div class="col-lg-5 concierge-info p-5 p-lg-100" data-aos="fade-right">
+        <div class="d-flex align-items-center gap-2 mb-4">
+          <span class="gold-dot"></span>
+          <span class="text-gold tracking-widest small fw-bold">PRIVATE CONSULTATIONS</span>
+        </div>
+        <h2 class="display-4 luxury-font mb-4">Reserve Your <br><span class="italic-serif">Transformation</span></h2>
+        <p class="mb-5 lead-sm">Our diary fills quickly. Please provide your details, and our concierge will curate a timeline for your vision.</p>
+        
+        <div class="contact-details mt-auto">
+          <div class="detail-item">
+            <label>VISIT THE STUDIO</label>
+            <p>45 Fashion Square, South Extension, Delhi</p>
+          </div>
+          <div class="detail-item">
+            <label>DIRECT LINE</label>
+            <p>+91 98765 43210</p>
+          </div>
+          <div class="detail-item">
+            <label>ENQUIRIES</label>
+            <p class="text-gold">concierge@luxestudio.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: The Form -->
+      <div class="col-lg-7 concierge-form-wrap p-5 p-lg-100 bg-white" data-aos="fade-left">
+        <form [formGroup]="contactForm" (ngSubmit)="onSumbit(contactForm)" class="modern-form">
+          <div class="row g-4">
+            
+            <div class="col-md-6 group">
+              <input type="text" formControlName="name" required>
+              <span class="highlight"></span>
+              <span class="bar"></span>
+              <label>FULL NAME</label>
+            </div>
+
+            <div class="col-md-6 group">
+              <input type="email" formControlName="email" required>
+              <span class="highlight"></span>
+              <span class="bar"></span>
+              <label>EMAIL ADDRESS</label>
+            </div>
+
+            <div class="col-12 mt-5">
+              <p class="form-sub-label">SERVICE OF INTEREST</p>
+              <div class="custom-select-wrapper">
+                <select formControlName="service" class="minimal-select">
+                  <option value="bridal">Bridal Artistry</option>
+                  <option value="party">Editorial & Event Glam</option>
+                  <option value="tutorial">Masterclass / Private Lesson</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="col-12 mt-5 group">
+              <textarea formControlName="message" rows="3" required></textarea>
+              <span class="highlight"></span>
+              <span class="bar"></span>
+              <label>SHARE YOUR VISION</label>
+            </div>
+
+            <div class="col-12 mt-5">
+              <button type="submit" [disabled]="contactForm.invalid || isSubmitting" class="luxe-submit-btn">
+                <span class="btn-text">{{ isSubmitting ? 'PROCESSING...' : 'REQUEST AVAILABILITY' }}</span>
+                <span class="btn-line"></span>
+              </button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>

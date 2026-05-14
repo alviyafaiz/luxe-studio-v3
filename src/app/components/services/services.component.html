@@ -1,0 +1,82 @@
+<!-- <section id="services" class="services-modern py-100">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-md-8">
+        <h6 class="text-gold tracking-widest mb-3">EXPERTISE</h6>
+        <h2 class="display-3 luxury-font">Our Signature <span class="italic-serif">Artistry</span></h2>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <p class="text-muted small">Tailored beauty experiences for the modern individual.</p>
+      </div>
+    </div>
+
+    <div class="row g-0">
+      <div *ngFor="let item of salonServices; let i = index" class="col-md-6 col-lg-4">
+        <div class="service-card-new">
+          <div class="card-number">0{{i + 1}}</div>
+          <div class="card-content">
+            <h3 class="luxury-font h2">{{item.name}}</h3>
+            <p class="service-desc">{{item.description}}</p>
+            <div class="card-footer-action">
+              <span class="modern-price">{{item.price}}</span>
+              <a class="arrow-link"><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="service-bg-image" [style.backgroundImage]="'url(' + item.img + ')'"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+
+<section id="services" class="services-mosaic">
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      
+      <!-- Sticky Left Side: The "Vibe" -->
+      <div class="col-lg-4 d-none d-lg-block sticky-column">
+        <div class="sticky-content">
+          <h6 class="text-gold tracking-widest mb-4">THE MENU</h6>
+          <h2 class="display-2 luxury-font text-white">The <br> <span class="italic-serif">Art</span> of <br> Glow.</h2>
+          <p class="mt-4 text-white-50 small pe-5">
+            Every face is a unique canvas. We combine high-definition techniques with luxury products to ensure you don't just look beautiful—you look unforgettable.
+          </p>
+          <div class="scroll-indicator mt-5">
+            <span class="text-gold small tracking-widest">SCROLL TO EXPLORE</span>
+            <div class="line"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: The Service Stream -->
+      <div class="col-lg-8 ms-auto">
+        <div class="services-list">
+          <div *ngFor="let item of salonServices; let i = index" class="service-row" data-aos="fade-left">
+            <div class="row align-items-center g-0">
+              <!-- Service Number & Name -->
+              <div class="col-md-6 p-5">
+                <span class="row-number">0{{i+1}}</span>
+                <h3 class="luxury-font h1 mt-2">{{item.name}}</h3>
+                <p class="text-muted mt-3 mb-4">{{item.description}}</p>
+                <div class="d-flex align-items-center gap-4">
+                  <span class="fw-bold fs-4">{{item.price}}</span>
+                  <button class="btn-book-link">BOOK SESSION <i class="bi bi-arrow-right ms-2"></i></button>
+                </div>
+              </div>
+              
+              <!-- Service High-Res Visual -->
+              <div class="col-md-6 position-relative overflow-hidden">
+                <div class="service-visual-wrap">
+                  <img [src]="item.img" [alt]="item.name" class="service-img">
+                  <div class="img-overlay-gold"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

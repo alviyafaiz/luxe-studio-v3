@@ -1,0 +1,246 @@
+.gold-divider { width: 60px; height: 3px; background: #d4af37; margin-top: 10px; }
+    .portfolio-card { position: relative; overflow: hidden; border-radius: 12px; cursor: pointer; }
+    .portfolio-card img { transition: 0.6s transform; }
+    .portfolio-overlay { 
+      position: absolute; inset: 0; background: rgba(26, 26, 26, 0.8); 
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      opacity: 0; transition: 0.4s; color: #fff;
+    }
+    .portfolio-card:hover img { transform: scale(1.1); }
+    .portfolio-card:hover .portfolio-overlay { opacity: 1; }
+    .category { font-size: 0.7rem; letter-spacing: 2px; color: #d4af37;  }
+
+
+
+
+    .gallery-item { border-radius: 8px; cursor: pointer; }
+    .gallery-overlay { 
+      position: absolute; inset: 0; background: rgba(26,26,26,0.8); 
+      opacity: 0; transition: 0.4s ease; 
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-item:hover img { transform: scale(1.08); transition: 0.6s ease; }
+    .text-gold { color: #d4af37; }
+
+
+
+
+
+
+    .portfolio-item:hover img {
+      transform: scale(1.1);
+    }
+    .portfolio-item {
+      transition: 0.3s;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+
+
+
+
+    .portfolio-curated {
+  background-color: #ffffff;
+  padding: 60px 0;
+}
+
+.mb-100 { margin-bottom: 100px; }
+
+/* Filter Links */
+.filter-link {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  color: #999;
+  transition: 0.3s;
+  position: relative;
+}
+
+.filter-link.active, .filter-link:hover {
+  color: #121212;
+}
+
+.filter-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px; left: 0; width: 100%; height: 1px;
+  background: #d4af37;
+}
+
+/* The Card Architecture */
+.masterpiece-card {
+  position: relative;
+  transition: 0.5s all ease;
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  height: 500px; /* Tall, editorial aspect ratio */
+  background: #f9f9f9;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* The Shutter Effect */
+.shutter-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(18, 18, 18, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.view-btn {
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 25px;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  transform: translateY(20px);
+  transition: 0.5s;
+}
+
+.masterpiece-card:hover .gallery-img {
+  transform: scale(1.1);
+}
+
+.masterpiece-card:hover .shutter-overlay {
+  opacity: 1;
+}
+
+.masterpiece-card:hover .view-btn {
+  transform: translateY(0);
+}
+
+/* Details Section */
+.category-tag {
+  color: #d4af37;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.item-title {
+  font-size: 1.5rem;
+  margin-top: 5px;
+  color: #121212;
+}
+
+.detail-line {
+  width: 40px;
+  height: 1px;
+  background: #eee;
+  transition: 0.5s;
+}
+
+.masterpiece-card:hover .detail-line {
+  width: 80px;
+  background: #d4af37;
+}
+
+/* Staggered Grid Helper */
+@media (min-width: 992px) {
+  .mt-lg-5 { margin-top: 80px !important; }
+}
+
+/* Add this to your masterpiece-card or the col-md-4 wrapper */
+.masterpiece-card {
+  animation: fadeIn 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ensure the active link has the gold underline we designed earlier */
+.filter-link.active {
+  color: #121212;
+}
+
+.filter-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #d4af37;
+  animation: scaleLine 0.3s forwards;
+}
+
+@keyframes scaleLine {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+
+.py-120 { padding: 120px 0; }
+
+.stat-item h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+}
+
+.filter-count {
+  display: block;
+  font-size: 0.65rem;
+  color: #ccc;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.portfolio-filter-wrap {
+  border-right: 2px solid #d4af37;
+  padding-right: 20px;
+}
+
+/* Modern Pill Buttons */
+.filter-btn {
+  background: transparent;
+  border: 1px solid #eee;
+  padding: 8px 20px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.4s;
+}
+
+.filter-btn.active {
+  background: #121212;
+  color: #ffffff;
+  border-color: #121212;
+}
+
+.filter-btn:hover:not(.active) {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+/* Mobile Tweak */
+@media (max-width: 991px) {
+  .portfolio-filter-wrap {
+    border-right: none;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    margin-top: 20px;
+  }
+}
